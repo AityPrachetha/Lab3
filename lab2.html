@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Box Model Lab</title>
+
+    <style>
+
+        /* Common styling for all boxes */
+        .box {
+            width: 200px;
+            height: 150px;
+            padding: 20px;
+            margin: 15px;
+            border: 4px solid blue;
+            background-color: lightyellow;
+            text-align: center;
+        }
+
+        /* Three different colored borders */
+        .box1 {
+            border-color: red;
+        }
+
+        .box2 {
+            border-color: green;
+        }
+
+        .box3 {
+            border-color: blue;
+        }
+
+        /* Exercise 3: Inline-block */
+        .container {
+            font-size: 0;
+        }
+
+        .container .box {
+            display: inline-block;
+            font-size: 16px;
+            vertical-align: top;
+        }
+
+        /* Rounded corners */
+        .box1 {
+            border-radius: 10px;
+        }
+
+        .box2 {
+            border-radius: 25px;
+        }
+
+        .box3 {
+            border-radius: 50px;
+        }
+
+        /* Box sizing example */
+        .content-box {
+            box-sizing: content-box;
+            width: 200px;
+            padding: 20px;
+            border: 5px solid red;
+        }
+
+        .border-box {
+            box-sizing: border-box;
+            width: 200px;
+            padding: 20px;
+            border: 5px solid green;
+        }
+
+        /* Display examples */
+        .block-example {
+            display: block;
+            background-color: lightblue;
+            margin: 5px;
+        }
+
+        .inline-example {
+            display: inline;
+            background-color: lightgreen;
+        }
+
+        .inline-block-example {
+            display: inline-block;
+            background-color: lightpink;
+            width: 120px;
+            height: 50px;
+            margin: 5px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Box Model and Layout</h1>
+
+    <h2>1. Three Div Boxes</h2>
+
+    <div class="container">
+
+        <div class="box box1">
+            Box 1
+            <br>Red Border
+        </div>
+
+        <div class="box box2">
+            Box 2
+            <br>Green Border
+        </div>
+
+        <div class="box box3">
+            Box 3
+            <br>Blue Border
+        </div>
+
+    </div>
+
+    <h2>2. Display: Block</h2>
+
+    <div class="block-example">Block Element 1</div>
+    <div class="block-example">Block Element 2</div>
+
+    <h2>3. Display: Inline</h2>
+
+    <span class="inline-example">Inline Element 1</span>
+    <span class="inline-example">Inline Element 2</span>
+
+    <h2>4. Display: Inline-block</h2>
+
+    <div class="inline-block-example">Inline Block 1</div>
+    <div class="inline-block-example">Inline Block 2</div>
+
+    <h2>5. Box Sizing: Content-box</h2>
+
+    <div class="content-box">
+        Content Box
+    </div>
+
+    <h2>6. Box Sizing: Border-box</h2>
+
+    <div class="border-box">
+        Border Box
+    </div>
+
+</body>
+</html>
